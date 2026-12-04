@@ -11,7 +11,7 @@
 | **Nmap** | Easy | Recon, Scan de ports, NSE | [Voir](./room-nmap) |
 | **Governance & Regulation** | Easy | NIST, ISO 27001, GDPR, Risk | [Voir](./room-governance) |
 | **Room 5** | TBC | TBC | [Voir](./room-5) |
-| **Wazuh** | TBC | TBC | [Voir](./room-5) |
+| **Wazuh** | Medium | SIEM | [Voir](./room-5) |
 
 ## 🎯 Application Professionnelle
 Ces labs me servent à sécuriser mes projets Laravel + React Native :
